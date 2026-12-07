@@ -14,7 +14,7 @@ RUN test -n "${SERVICE}" && \
     CGO_ENABLED=0 GOOS=$TARGETOS GOARCH=$TARGETARCH \
     go build -trimpath -ldflags="-s -w" -o /myapp ./services/${SERVICE}/cmd/app
 
-FROM alpine:3.24 AS run
+FROM alpine:3.25 AS run
 
 COPY --from=build /myapp /myapp
 
