@@ -38,7 +38,7 @@ services:
       retries: 15
 
   nats:
-    image: nats:2.15.3
+    image: nats:2.15.4
     command: ['-js', '-m', '8222']
     ports:
       - '4222:4222'
