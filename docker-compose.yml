@@ -45,7 +45,7 @@ services:
       - '8222:8222'
 
   temporal:
-    image: temporalio/temporal:1.10.1
+    image: temporalio/temporal:1.11.0
     # A file-backed store: workflows and the reconciliation schedule survive a container restart.
     command: ['server', 'start-dev', '--ip', '0.0.0.0', '--db-filename', '/home/temporal/temporal.db']
     volumes:
